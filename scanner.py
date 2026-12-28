@@ -11,6 +11,7 @@ def send_telegram(msg: str):
     requests.post(url, json={"chat_id": CHAT_ID, "text": msg}, timeout=10)
 
 def main():
+    send_telegram("בדיקה: החיבור לטלגרם תקין.")
     # מורידים שנה אחורה כדי שיהיו לפחות 150 ימי מסחר
     df = yf.download(TICKER, period="1y", interval="1d", progress=False)
     close = df["Close"].squeeze()
