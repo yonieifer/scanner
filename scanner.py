@@ -12,6 +12,7 @@ def send_telegram(msg: str):
     print("Telegram status:", r.status_code, r.text)
 
 def main():
+    send_telegram("בדיקה: הקוד והטוקן החדש עובדים!")
     df = yf.download(TICKER, period="1y", interval="1d", progress=False)
     close = df["Close"].squeeze()
 
