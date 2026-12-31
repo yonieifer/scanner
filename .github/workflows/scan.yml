@@ -1,9 +1,9 @@
-name: Scanner
+name: QQQ SMA150 Scanner
 
 on:
   schedule:
     - cron: "15 21 * * 1-5"
-  workflow_dispatch: 
+  workflow_dispatch:
 
 jobs:
   scan:
